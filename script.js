@@ -90,6 +90,7 @@ function endTest() {
     isTestActive = false;
     userInput.disabled = true;
     startButton.disabled = false;
+}
 
 function resetTest() {
     clearInterval(timerInterval);
